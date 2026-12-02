@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/84Snakes` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppSnakes`](https://github.com/YuZhangWang/CppSnakes) |
-| 配套博客 | [Rust 多蛇游戏实验](https://yuzhang.wang/project-cpp-snakes/) |
+| 配套博客 | [Rust 多蛇游戏实验](https://yuzhang.wang/237-cpp-snakes/) |
 
 ## 目录结构
 
@@ -135,7 +135,7 @@ struct Block {
 
 ## 相关文章
 
-- 博客文章：[Rust 多蛇游戏实验](https://yuzhang.wang/project-cpp-snakes/)
+- 博客文章：[Rust 多蛇游戏实验](https://yuzhang.wang/237-cpp-snakes/)
 - GitHub 仓库：[CppSnakes](https://github.com/YuZhangWang/CppSnakes)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
